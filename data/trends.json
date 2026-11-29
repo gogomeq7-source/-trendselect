@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T14:22:05+00:00",
+  "updatedAt": "2026-11-29T14:25:18+00:00",
   "generator": "TrendSelect RSS Radar 1.0",
   "trends": [
     {
@@ -17,18 +17,18 @@
       "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html"
     },
     {
-      "id": "auto-630aed1a74",
+      "id": "auto-6d1a6867e8",
       "category": "KI",
-      "title": "heise-Angebot: iX-Workshop: Harness Engineering – Arbeitsrahmen für KI-Coding-Agenten gest",
+      "title": "heise-Angebot: Requirements Engineering in Zeiten von KI: Online-Konferenz KI meets RE 202",
       "symbol": "✦",
       "relevance": 84,
-      "date": "28.11.2026",
-      "description": "Gute Prompts allein reichen nicht: Entscheidend sind Kontext, Werkzeuge, Regeln und die richtige Kontrolle.",
+      "date": "29.11.2026",
+      "description": "heise-Angebot: Requirements Engineering in Zeiten von KI: Online-Konferenz KI meets RE 2027 zeigt neue Dynamik im Bereich KI.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/iX-Workshop-Harness-Engineering-Arbeitsrahmen-fuer-KI-Coding-Agenten-gestalten-11533370.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/Requirements-Engineering-in-Zeiten-von-KI-Online-Konferenz-KI-meets-RE-2027-11534916.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
       "id": "auto-fb7eacd9ae",
@@ -101,18 +101,18 @@
       "sourceUrl": "https://www.heise.de/news/Auch-die-Stillen-kommen-zu-Wort-Neue-App-will-Unterrichtsgespraeche-aendern-11540417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-5c677cf4f9",
+      "id": "auto-c420d27335",
       "category": "Gesellschaft",
-      "title": "Bundesregierung will KI-Anbieter zur Kasse bitten",
+      "title": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
       "symbol": "◎",
-      "relevance": 84,
-      "date": "27.11.2026",
-      "description": "KI-Systeme konkurrieren mit Werken von Kreativen.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "relevance": 83,
+      "date": "29.11.2026",
+      "description": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Bundesregierung-will-KI-Anbieter-zur-Kasse-bitten-11540057.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "source": "tagesschau.de",
+      "sourceUrl": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html"
     },
     {
       "id": "auto-8a0ce3c1ba",
@@ -129,32 +129,18 @@
       "sourceUrl": "https://www.heise.de/news/Energiemarkt-2026-Solar-boomt-doch-Grosshandelspreise-ziehen-wieder-an-11541379.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-61024bfbcc",
+      "id": "auto-f0dc626f50",
       "category": "Nachhaltigkeit",
-      "title": "Bezahlkarten mit LED-Leuchteffekten dank NFC-Speisung",
+      "title": "Bidirektionales Laden: VW-Tochter Elli startet Rückspeise-Angebot",
       "symbol": "↻",
       "relevance": 84,
-      "date": "27.11.2026",
-      "description": "Bezahlkarten mit Lichteffekten leuchten am drahtlosen Bezahlterminal auf.",
+      "date": "29.11.2026",
+      "description": "Für knapp 2000 Euro verkauft Elli künftig eine DC-Wallbox für VW, Cupra und Škoda.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Bezahlkarten-mit-LED-Leuchteffekten-dank-NFC-Speisung-11540578.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-      "id": "auto-0f8899f49b",
-      "category": "Business",
-      "title": "Kommentar: Auch ein Weltmarktführer kann zum nächsten Kodak werden",
-      "symbol": "↗",
-      "relevance": 87,
-      "date": "27.11.2026",
-      "description": "KI schreibt die Spielregeln schneller neu, als viele Unternehmen sie lesen können.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "Jetzt",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/meinung/Kommentar-Wer-die-KI-Revolution-verschlaeft-wacht-als-Kodak-auf-11536532.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/Bidirektionales-Laden-VW-Tochter-Elli-startet-Rueckspeise-Angebot-11541776.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
       "id": "auto-7364c5edc2",
@@ -171,46 +157,60 @@
       "sourceUrl": "https://www.tagesschau.de/inland/umweltminister-schneider-rhein-umbau-100.html"
     },
     {
-      "id": "auto-b236a4dc52",
-      "category": "Technologie",
-      "title": "Medienbericht: Telekom und Rheinmetall wollen Palantir Konkurrenz machen",
-      "symbol": "◇",
-      "relevance": 84,
-      "date": "28.11.2026",
-      "description": "Schutz vor Sabotage, Cyberangriffen und Drohnen: Telekom und Rheinmetall wollen Betreibern kritischer Infrastruktur eine neue Aufklärungsplattform verkaufen.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "id": "auto-b443eb12b5",
+      "category": "Business",
+      "title": "Reallöhne im 3. Quartal 2026 um 1,3 % höher als im Vorjahresquartal",
+      "symbol": "↗",
+      "relevance": 85,
+      "date": "26.11.2026",
+      "description": "Die Reallöhne der Arbeitnehmerinnen und Arbeitnehmer in Deutschland waren im 3.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von Statistisches Bundesamt abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
-      "horizon": "1–3 Jahre",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Medienbericht-Telekom-und-Rheinmetall-wollen-Palantir-Konkurrenz-machen-11541409.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "horizon": "Jetzt",
+      "source": "Statistisches Bundesamt",
+      "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_411_62321.html"
     },
     {
-      "id": "auto-2accc8011a",
+      "id": "auto-95e709093b",
       "category": "KI",
-      "title": "Developer-Häppchen: Twig sortiert sprachgerecht, Qt Creator steuert KI-Agenten",
+      "title": "heise-Angebot: iX-Workshop: Lokale KI effizient betreiben und Prozesse automatisieren",
       "symbol": "✦",
       "relevance": 84,
-      "date": "28.11.2026",
-      "description": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu MantisBT, Fastbelt, Twig, Qt Creator, W3C, IPFire, Kubernetes, Vim Classic und Kotlin.",
+      "date": "29.11.2026",
+      "description": "Erfahren Sie, wie Sie lokale KI-Modelle effizient betreiben, in eigene Anwendungen integrieren und an interne Daten anbinden, um Workflows zu automatisieren.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Developer-Haeppchen-Twig-sortiert-sprachgerecht-Qt-Creator-steuert-KI-Agenten-11538863.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/iX-Workshop-Lokale-KI-effizient-betreiben-und-Prozesse-automatisieren-11526187.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-58c6a986a7",
+      "id": "auto-43c172f8a8",
       "category": "Technologie",
-      "title": "Top 10: Das beste Heizkörperthermostat im Test – ohne Cloud ab 30 Euro",
+      "title": "Missing Link: „Wer will schon mit dem Handy im Internet surfen?“",
       "symbol": "◇",
       "relevance": 84,
-      "date": "27.11.2026",
-      "description": "Smarte Heizkörperthermostate senken die Heizkosten und steigern den Komfort.",
+      "date": "29.11.2026",
+      "description": "Quam war Deutschlands erster virtueller Mobilfunkanbieter und galt als UMTS-Hoffnungsträger.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-heizkoerperthermostat-im-test-ohne-cloud-ab-30-euro/1e43f3r?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/hintergrund/Missing-Link-Wer-will-schon-mit-dem-Handy-im-Internet-surfen-11540880.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+      "id": "auto-630aed1a74",
+      "category": "KI",
+      "title": "heise-Angebot: iX-Workshop: Harness Engineering – Arbeitsrahmen für KI-Coding-Agenten gest",
+      "symbol": "✦",
+      "relevance": 84,
+      "date": "28.11.2026",
+      "description": "Gute Prompts allein reichen nicht: Entscheidend sind Kontext, Werkzeuge, Regeln und die richtige Kontrolle.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "Jetzt",
+      "source": "heise online",
+      "sourceUrl": "https://www.heise.de/news/iX-Workshop-Harness-Engineering-Arbeitsrahmen-fuer-KI-Coding-Agenten-gestalten-11533370.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
   ]
 }
