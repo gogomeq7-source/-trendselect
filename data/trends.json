@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:33:10+00:00",
+  "updatedAt": "2026-12-07T17:18:46+00:00",
   "generator": "TrendSelect RSS Radar 1.0",
   "trends": [
     {
@@ -17,46 +17,46 @@
       "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html"
     },
     {
-      "id": "auto-274b679152",
+      "id": "auto-085f2396be",
       "category": "KI",
-      "title": "KI bei Apple: FileMaker mit Coding-Agenten, Online-Laden mit Agenten-Shopping",
+      "title": "OpenEuroLLM veröffentlicht erstes offenes KI-Sprachmodell",
       "symbol": "✦",
       "relevance": 87,
-      "date": "04.12.2026",
-      "description": "Auch bei Apple ist der Hype um agentische KI ausgebrochen.",
+      "date": "07.12.2026",
+      "description": "Das europäische KI-Projekt OpenEuroLLM veröffentlicht sein erstes Sprachmodell Prelude 9B und legt auch dessen Trainingsprozess offen.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/KI-bei-Apple-FileMaker-mit-Coding-Agenten-Online-Laden-mit-Agenten-Shopping-11547053.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/Europaeische-KI-OpenEuroLLM-legt-erstes-Sprachmodell-offen-11550209.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-76ddfbd04e",
+      "id": "auto-007d7e4f8a",
       "category": "Technologie",
-      "title": "heise+ | Cyber-Risiko Lieferkette: Pflichten und Absicherung im Überblick",
+      "title": "Cyberangriff: LG-Batteriesparte fährt Produktion wieder hoch",
       "symbol": "◇",
       "relevance": 84,
-      "date": "06.12.2026",
-      "description": "KI-gestützte Cyberangriffe über Zulieferer setzen Unternehmen unter Zeitdruck: zahlreiche Melde- und Dokumentationspflichten greifen sofort.",
+      "date": "07.12.2026",
+      "description": "Der südkoreanische LG-Konzern hat nach einem Cyberangriff die Akkuproduktion gestoppt.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/hintergrund/Cyber-Risiko-Lieferkette-Pflichten-und-Absicherung-im-Ueberblick-11504503.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+      "sourceUrl": "https://www.heise.de/news/Cyberangriff-LG-Batteriesparte-faehrt-Produktion-wieder-hoch-11551415.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-035f4bf75f",
+      "id": "auto-27eeaf0f57",
       "category": "Technologie",
-      "title": "Emacs wird 50: Wie der Texteditor die Softwarewelt prägte",
+      "title": "USA sperren Netzbetreiber RETN: Experten fürchten Spaltung des Internets",
       "symbol": "◇",
       "relevance": 84,
-      "date": "06.12.2026",
-      "description": "Emacs wird 50: Wie der Texteditor die Softwarewelt prägte zeigt neue Dynamik im Bereich Technologie.",
+      "date": "07.12.2026",
+      "description": "Die USA untersagen RETN erstmals auch Peering und Transit.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/hintergrund/Emacs-wird-50-Wie-der-Texteditor-die-Softwarewelt-praegte-11545601.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/USA-sperren-Netzbetreiber-RETN-Experten-fuerchten-Spaltung-des-Internets-11550954.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
       "id": "auto-9d6a8c7358",
@@ -73,46 +73,46 @@
       "sourceUrl": "https://www.heise.de/news/KI-treibt-Jobwandel-89-Millionen-Stellen-mehr-aber-grosse-Weiterbildungsluecke-11550898.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-de6ad1e0a8",
+      "id": "auto-20e265415a",
       "category": "Business",
-      "title": "Einzelhandelsumsatz im Oktober 2026 real um 0,5 % höher als im Vormonat",
+      "title": "Marktbericht: Nvidia-Sorgen belasten den DAX",
       "symbol": "↗",
-      "relevance": 88,
-      "date": "30.11.2026",
-      "description": "Der Umsatz der Einzelhandelsunternehmen in Deutschland ist nach vorläufigen Ergebnissen des Statistischen Bundesamtes (Destatis) im Oktober 2026 gegenüber September 2026 …",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von Statistisches Bundesamt abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "relevance": 89,
+      "date": "07.12.2026",
+      "description": "Auch in der neuen Handelswoche steht die Technologiebranche im Fokus: Die Sorgen rund um die Nvidia-Bilanz drücken auf die Stimmung - und die schwachen Industrieaufträge …",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
-      "source": "Statistisches Bundesamt",
-      "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_415_45212.html"
+      "source": "tagesschau.de",
+      "sourceUrl": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html"
     },
     {
-      "id": "auto-2fc58b755e",
+      "id": "auto-958b7ccef9",
       "category": "Gesellschaft",
-      "title": "EU Kids Act: Irischer Kompromiss plant nächtliche Sperre für Jugendliche",
+      "title": "Eisenkot meldet Regierungsbildung in Israel",
       "symbol": "◎",
-      "relevance": 84,
-      "date": "04.12.2026",
-      "description": "Die irische Ratspräsidentschaft legt einen Kompromiss zum EU Kids Act vor: nächtliche Sperrstunde für soziale Medien und strengere KI-Regeln.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "1–3 Jahre",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/EU-Kids-Act-Irischer-Kompromiss-plant-naechtliche-Sperre-fuer-Jugendliche-11550128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-      "id": "auto-b9527583b7",
-      "category": "Gesellschaft",
-      "title": "\"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen",
-      "symbol": "◎",
-      "relevance": 83,
+      "relevance": 86,
       "date": "06.12.2026",
-      "description": "Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch Deutschland zur Folge haben.",
+      "description": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html"
+      "sourceUrl": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
+    },
+    {
+      "id": "auto-ed2963e75a",
+      "category": "Gesellschaft",
+      "title": "Israel: Eisenkots wackeliges Regierungskonstrukt",
+      "symbol": "◎",
+      "relevance": 83,
+      "date": "07.12.2026",
+      "description": "Er hat nach wie vor keine Mehrheit im israelischen Parlament, glaubt aber, dass er eine Vertrauensabstimmung übersteht: Ex-General Eisenkot will Premier Netanjahu mit …",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "1–3 Jahre",
+      "source": "tagesschau.de",
+      "sourceUrl": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html"
     },
     {
       "id": "auto-bcdd4c6858",
@@ -129,18 +129,18 @@
       "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html"
     },
     {
-      "id": "auto-01132919c2",
+      "id": "auto-35b2826a26",
       "category": "Nachhaltigkeit",
-      "title": "Rekordquartal: 65,4 Prozent des eingespeisten Stroms aus erneuerbaren Quellen",
+      "title": "Inflationsrate im November 2026 voraussichtlich +2,6 %",
       "symbol": "↻",
-      "relevance": 87,
-      "date": "04.12.2026",
-      "description": "Wind- und Solaranlagen haben im Sommer 2026 so viel Strom eingespeist wie nie in einem dritten Quartal.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "relevance": 84,
+      "date": "30.11.2026",
+      "description": "Die Inflationsrate in Deutschland wird im November 2026 voraussichtlich +2,6 % betragen.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von Statistisches Bundesamt abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Rekordquartal-65-4-Prozent-des-eingespeisten-Stroms-aus-erneuerbaren-Quellen-11549411.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "source": "Statistisches Bundesamt",
+      "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
     },
     {
       "id": "auto-e25c1a8d92",
@@ -157,60 +157,60 @@
       "sourceUrl": "https://www.heise.de/news/Mercedes-Benz-und-IG-Metall-einigen-sich-im-Tarifstreit-11550888.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-06882fd4e8",
+      "id": "auto-4051ec23f5",
       "category": "Business",
-      "title": "Mercedes-Benz will alle deutschen Werke erhalten",
+      "title": "Cyberangriff: LG stoppt weltweite Batterieproduktion",
       "symbol": "↗",
       "relevance": 86,
-      "date": "05.12.2026",
-      "description": "Seit Wochen gibt es Streit bei Mercedes-Benz: Das Unternehmen will sparen, die Arbeitnehmer sind besorgt.",
+      "date": "07.12.2026",
+      "description": "Ein Cyberangriff legt den Batteriehersteller LG Energy Solution lahm.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
       "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html"
+      "sourceUrl": "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html"
     },
     {
-      "id": "auto-f5ef43c09c",
-      "category": "Nachhaltigkeit",
-      "title": "Hintergrund: Irrtümer beim Stromsparen - und wie es richtig geht",
-      "symbol": "↻",
-      "relevance": 86,
-      "date": "05.12.2026",
-      "description": "In der kalten Jahreszeit steigt der Stromverbrauch.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "1–3 Jahre",
-      "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/wirtschaft/verbraucher/stromsparen-heizen-tipps-100.html"
-    },
-    {
-      "id": "auto-35b2826a26",
-      "category": "Nachhaltigkeit",
-      "title": "Inflationsrate im November 2026 voraussichtlich +2,6 %",
-      "symbol": "↻",
-      "relevance": 85,
-      "date": "30.11.2026",
-      "description": "Die Inflationsrate in Deutschland wird im November 2026 voraussichtlich +2,6 % betragen.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von Statistisches Bundesamt abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "1–3 Jahre",
-      "source": "Statistisches Bundesamt",
-      "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
-    },
-    {
-      "id": "auto-d90934f014",
-      "category": "Technologie",
-      "title": "China will soziale Interaktion mit Humanoiden regulieren",
-      "symbol": "◇",
+      "id": "auto-cdd1c2d4c2",
+      "category": "KI",
+      "title": "Mac-Netzwerkwächter Little Snitch 7: Update mit KI",
+      "symbol": "✦",
       "relevance": 84,
-      "date": "05.12.2026",
-      "description": "Der rapide Einzug von robotischen Begleitern in die chinesische Gesellschaft alarmiert die Behörden: Menschen sollen sich daran nicht zu sehr gewöhnen.",
+      "date": "07.12.2026",
+      "description": "Objective Development aus Österreich hat seiner Application-Firewall neue Funktionen verpasst.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "Jetzt",
+      "source": "heise online",
+      "sourceUrl": "https://www.heise.de/news/Mac-Netzwerkwaechter-Little-Snitch-7-Update-mit-KI-11551719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+      "id": "auto-b5c48ed936",
+      "category": "KI",
+      "title": "Neues Tool: Textverschleierung gegen KI-Scraping",
+      "symbol": "✦",
+      "relevance": 84,
+      "date": "07.12.2026",
+      "description": "Eine Browser-Erweiterung will Texte vor dem Auslesen durch KI schützen: Für Menschen bleibt der Text lesbar, für scrapende KIs wird er unbrauchbar.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "Jetzt",
+      "source": "heise online",
+      "sourceUrl": "https://www.heise.de/news/Neues-Tool-Textverschleierung-gegen-KI-Scraping-11551867.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+      "id": "auto-120a085915",
+      "category": "Nachhaltigkeit",
+      "title": "Stromsparen: Raspberry Pi 5 lernt „Suspend to RAM“",
+      "symbol": "↻",
+      "relevance": 84,
+      "date": "07.12.2026",
+      "description": "Der Raspberry Pi 5 hat mehr Dampf als die Vorgänger, schluckt im Schlaf aber ordentlich Strom.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/China-will-soziale-Interaktion-mit-Humanoiden-regulieren-11550756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/Stromsparen-Raspberry-Pi-5-lernt-Suspend-to-RAM-11551837.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
   ]
 }
