@@ -1,34 +1,48 @@
 {
-  "updatedAt": "2026-12-10T21:03:39+00:00",
+  "updatedAt": "2026-12-11T22:10:03+00:00",
   "generator": "TrendSelect RSS Radar 1.0",
   "trends": [
     {
-      "id": "auto-7b5b4dff93",
+      "id": "auto-722b688b3c",
       "category": "KI",
-      "title": "heise-Angebot: KI-Projekte bauen und betreiben: Das Programm der Mastering AI 2027 steht",
-      "symbol": "✦",
-      "relevance": 87,
-      "date": "10.12.2026",
-      "description": "heise-Angebot: KI-Projekte bauen und betreiben: Das Programm der Mastering AI 2027 steht zeigt neue Dynamik im Bereich KI.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "Jetzt",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/KI-Projekte-bauen-und-betreiben-Das-Programm-der-Mastering-AI-2027-steht-11553695.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-      "id": "auto-63bbf7156b",
-      "category": "KI",
-      "title": "Heißluftfritteuse Severin S-Fry Digital AI im Test: KI schlägt Garzeit vor",
+      "title": "Rohöl im Überfluss, Diesel knapp: Was die IEA für 2027 erwartet",
       "symbol": "✦",
       "relevance": 84,
-      "date": "10.12.2026",
-      "description": "Die Severin S-Fry Digital AI erkennt Gargut per Kamera und bietet 8 l Garraum samt Sichtfenster für rund 100 Euro.",
+      "date": "11.12.2026",
+      "description": "Die Internationale Energieagentur rechnet 2027 mit deutlich weniger überschüssigem Öl.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/bestenlisten/testbericht/heissluftfritteuse-severin-s-fry-digital-ai-im-test-schlaegt-garzeit-mit-ki-vor/mlnzb4p?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/IEA-senkt-Prognose-fuer-Oelueberschuss-2027-um-mehr-als-ein-Drittel-11558128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+      "id": "auto-488e5a19d8",
+      "category": "KI",
+      "title": "Lokale KI macht Tippen überflüssig | c't 3003",
+      "symbol": "✦",
+      "relevance": 84,
+      "date": "11.12.2026",
+      "description": "Zwei- bis dreimal schneller als Tippen: c't 3003 hat ausprobiert, welche KI-Diktier-Apps ohne Cloud und Abo wirklich etwas taugen.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "Jetzt",
+      "source": "heise online",
+      "sourceUrl": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+      "id": "auto-a406bd7266",
+      "category": "Technologie",
+      "title": "Google knackt Bitcoin in 21 Sekunden – auf dem Papier",
+      "symbol": "◇",
+      "relevance": 87,
+      "date": "11.12.2026",
+      "description": "Vernetzte Quantencomputer könnten die Kryptografie hinter Bitcoin in 21 Sekunden knacken, so ein Forschungsmanuskript.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "1–3 Jahre",
+      "source": "heise online",
+      "sourceUrl": "https://www.heise.de/news/Google-knackt-Bitcoin-in-21-Sekunden-auf-dem-Papier-11557804.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
       "id": "auto-57882681f1",
@@ -45,46 +59,32 @@
       "sourceUrl": "https://www.heise.de/news/MIT-bekommt-einen-Quantencomputer-von-Google-11556714.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-ea73345064",
-      "category": "Technologie",
-      "title": "Geld zurück für 1&1-Internetkunden? Sammelklage startet",
-      "symbol": "◇",
-      "relevance": 84,
-      "date": "10.12.2026",
-      "description": "1&1 erhöhte bei laufenden Internetverträgen 2023 und 2026 die Preise – nach Ansicht von Verbraucherschützern unzulässig.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "1–3 Jahre",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Geld-zurueck-fuer-1-1-Internetkunden-Sammelklage-startet-11556349.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-      "id": "auto-0a24881fa5",
+      "id": "auto-6b776a6332",
       "category": "Business",
-      "title": "Produktpass und Plattform-Checks: EU will Online-Handel schärfer prüfen",
+      "title": "Marktbericht: Ist der KI-Boom noch zu bezahlen?",
       "symbol": "↗",
-      "relevance": 87,
-      "date": "10.12.2026",
-      "description": "Der European Product Act erfasst auch Software und KI und ändert Regeln für Refurbishing.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "relevance": 86,
+      "date": "11.12.2026",
+      "description": "Das Platzen einer Finanzierung für ein US-Rechenzentrum weckt an den Börsen weltweit Ängste: Ist die KI-Blase noch bezahlbar? Platzhirsch Nvidia, das Gesicht des KI-Booms, …",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Produktpass-und-Plattform-Checks-EU-will-Online-Handel-schaerfer-pruefen-11556708.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "source": "tagesschau.de",
+      "sourceUrl": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-nvidia-100.html"
     },
     {
-      "id": "auto-50a69cfc0f",
+      "id": "auto-c3e51cd8a3",
       "category": "Business",
-      "title": "Ubisoft: Tencent investiert weitere 448 Millionen Euro",
+      "title": "China bleibt 25 Jahre nach WTO-Beitritt ein schwieriger Handelspartner",
       "symbol": "↗",
-      "relevance": 87,
-      "date": "10.12.2026",
-      "description": "Tencent investiert 448 Millionen Euro in Ubisoft und baut seinen Anteil an der Tochter Vantage Studios aus.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "relevance": 86,
+      "date": "11.12.2026",
+      "description": "Vor 25 Jahren trat China der Welthandelsorganisation WTO bei.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Ubisoft-Tencent-investiert-weitere-448-Millionen-Euro-11555954.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "source": "tagesschau.de",
+      "sourceUrl": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/china-25-jahre-welthandelsorganisation-100.html"
     },
     {
       "id": "auto-228e8d7b85",
@@ -101,18 +101,18 @@
       "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_430_21711.html"
     },
     {
-      "id": "auto-3acd6ffda0",
+      "id": "auto-097d0b7c37",
       "category": "Gesellschaft",
-      "title": "Kann die AfD die Medienstaatsverträge kündigen?",
+      "title": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
       "symbol": "◎",
       "relevance": 83,
-      "date": "10.12.2026",
-      "description": "Die AfD-Fraktion in Sachsen-Anhalt hat beantragt, mehrere Staatsverträge zum Rundfunk zu kündigen.",
+      "date": "11.12.2026",
+      "description": "Der neue Premierminister Gadi Eisenkot möchte die gespaltene israelische Gesellschaft wieder einen.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/faq-kuendigung-staatsvertrag-100.html"
+      "sourceUrl": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html"
     },
     {
       "id": "auto-817b61aaeb",
@@ -143,32 +143,32 @@
       "sourceUrl": "https://www.heise.de/news/Studie-Abschwaechung-des-Golfstroms-wird-nur-Teile-Europas-im-Klimawandel-kuehlen-11556222.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-dca0ff4887",
+      "id": "auto-88daf8df02",
       "category": "Business",
-      "title": "Bauern leiden unter geringen Preisen und hohen Kosten",
+      "title": "Produzieren unter Beschuss: Wirtschaft in der Ukraine",
       "symbol": "↗",
       "relevance": 86,
-      "date": "10.12.2026",
-      "description": "Harte Arbeit, bei der immer weniger rumkommt: Die deutschen Landwirte haben im vergangenen Wirtschaftsjahr deutlich weniger verdient.",
+      "date": "11.12.2026",
+      "description": "Luftangriffe, Ausfall von Zulieferern, zerstörte Logistik: Unternehmen in der Ukraine mussten sich angesichts der Kriegsbedingungen neu aufstellen.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
       "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/wirtschaft/verbraucher/bauern-landwirtschaft-gewinneinbruch-krise-100.html"
+      "sourceUrl": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ukraine-unternehmen-aufrechterhaltung-produktion-100.html"
     },
     {
-      "id": "auto-64bb751312",
+      "id": "auto-9d925f18a1",
       "category": "Business",
-      "title": "Ex-CDU-Senator im AfD-Kabinett: Der Wandel des Peter Kurth",
+      "title": "Erzeugerpreise landwirtschaftlicher Produkte im Oktober 2026: -0,5 % gegenüber Oktober 202",
       "symbol": "↗",
-      "relevance": 86,
-      "date": "10.12.2026",
-      "description": "Peter Kurth ist neuer Wirtschafts- und Finanzminister im nun AfD-regierten Sachsen-Anhalt.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "relevance": 85,
+      "date": "11.12.2026",
+      "description": "Die Erzeugerpreise landwirtschaftlicher Produkte waren im Oktober 2026 um 0,5 % niedriger als im Oktober 2025.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von Statistisches Bundesamt abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
-      "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/inland/regional/berlin/peter-kurth-118.html"
+      "source": "Statistisches Bundesamt",
+      "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_433_61211.html"
     },
     {
       "id": "auto-2976f1a9d6",
@@ -185,32 +185,32 @@
       "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
     },
     {
-      "id": "auto-3c67a1e54f",
-      "category": "KI",
-      "title": "Gewaltprävention bei ChatGPT: OpenAI baut neue Notbremsen ein",
-      "symbol": "✦",
+      "id": "auto-e7c75e0801",
+      "category": "Technologie",
+      "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
+      "symbol": "◇",
       "relevance": 84,
-      "date": "10.12.2026",
-      "description": "ChatGPT soll bei Anzeichen von Gewaltbereitschaft früher ins Gespräch eingreifen.",
+      "date": "11.12.2026",
+      "description": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
-      "horizon": "Jetzt",
+      "horizon": "1–3 Jahre",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Gewaltpraevention-bei-ChatGPT-OpenAI-baut-neue-Notbremsen-ein-11556345.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-f5a3edad4f",
-      "category": "KI",
-      "title": "KI in der Verwaltung: Bund will vollautomatische Bescheide per Gesetz erlauben",
-      "symbol": "✦",
+      "id": "auto-14c5883097",
+      "category": "Technologie",
+      "title": "EU-Parlament debattiert Routerfreiheit: Was der DNA bisher vorsieht",
+      "symbol": "◇",
       "relevance": 84,
-      "date": "10.12.2026",
-      "description": "Anträge sollen laut Regierung nach drei Monaten automatisch als genehmigt gelten, KI darf Massenverfahren entscheiden.",
+      "date": "11.12.2026",
+      "description": "Der IMCO-Ausschuss des EU-Parlaments empfiehlt den passiven Netzabschlusspunkt im Digital Networks Act – die FSFE fordert eine verbindliche Verankerung.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
-      "horizon": "Jetzt",
+      "horizon": "1–3 Jahre",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/KI-in-der-Verwaltung-Bund-will-vollautomatische-Bescheide-per-Gesetz-erlauben-11556280.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/EU-Parlament-Binnenmarktausschuss-staerkt-Routerfreiheit-nur-unverbindlich-11558284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
   ]
 }
