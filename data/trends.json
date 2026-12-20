@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:53:56+00:00",
+  "updatedAt": "2026-12-20T10:57:03+00:00",
   "generator": "TrendSelect RSS Radar 1.0",
   "trends": [
     {
@@ -31,32 +31,32 @@
       "sourceUrl": "https://www.heise.de/news/KI-Update-Deep-Dive-Sprechende-KI-Agenten-veraendern-den-Kundenservice-11555608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-c3b6df4b46",
+      "id": "auto-edcdc0fb20",
       "category": "Technologie",
-      "title": "Handyticket.de-Ausfall: Deutschlandticket-App wieder lauffähig – Rest noch nicht",
+      "title": "Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall",
+      "symbol": "◇",
+      "relevance": 87,
+      "date": "19.12.2026",
+      "description": "Wer die Shelly Cloud etwa zur Fernsteuerung der Heimautomatisierung nutzt, muss wegen eines IT-Vorfalls neue Zugangsdaten erstellen.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "1–3 Jahre",
+      "source": "heise online",
+      "sourceUrl": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+      "id": "auto-8d7a1ac6e3",
+      "category": "Technologie",
+      "title": "Nvidia-Affäre: USA bereiten Anklage gegen Alice Huang vor",
       "symbol": "◇",
       "relevance": 84,
       "date": "19.12.2026",
-      "description": "Init Cloud Solutions hat ihre Deutschlandticket-App wieder zum Laufen gebracht.",
+      "description": "US-Handelsminister Howard Lutnick wurde im US-Senat zum Schmuggel von Nvidia-Chips nach China befragt.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Handyticket-de-Ausfall-Deutschlandticket-App-wieder-lauffaehig-Rest-noch-nicht-11566013.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-      "id": "auto-9c0ce9be11",
-      "category": "Technologie",
-      "title": "Hackerangriff trifft Polens Energiekonzern Orlen in mehreren Ländern",
-      "symbol": "◇",
-      "relevance": 84,
-      "date": "18.12.2026",
-      "description": "Eine Cyberattacke auf Polens größten Energiekonzern stört Kartenzahlungen, Tanklager und den Flughafen Warschau.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "1–3 Jahre",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Cyberangriff-auf-Mineraloelkonzern-Orlen-stoert-Kartenzahlungen-11566595.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/Nvidia-Affaere-USA-bereiten-Anklage-gegen-Alice-Huang-vor-11566956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
       "id": "auto-e1515e3792",
@@ -73,18 +73,18 @@
       "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_446_51.html"
     },
     {
-      "id": "auto-d3ebdd55cf",
+      "id": "auto-eab35362cc",
       "category": "Business",
-      "title": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
+      "title": "Besuche von Orchesterkonzerten, Theatern und Museen erneut gestiegen",
       "symbol": "↗",
-      "relevance": 86,
-      "date": "18.12.2026",
-      "description": "Die deutsche Wirtschaft dürfte in den kommenden Jahren moderat wachsen.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "relevance": 85,
+      "date": "17.12.2026",
+      "description": "Orchester, Theater und Museen in Deutschland haben in der Spielzeit 2023/2024 beziehungsweise im Jahr 2024 erneut einen Besucheranstieg verzeichnet.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von Statistisches Bundesamt abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
-      "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html"
+      "source": "Statistisches Bundesamt",
+      "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_445_216.html"
     },
     {
       "id": "auto-31d198895b",
@@ -101,18 +101,18 @@
       "sourceUrl": "https://www.heise.de/news/Norwegen-will-neue-Altersgrenze-fuer-soziale-Medien-einfuehren-11566688.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-4c2d6bcb2a",
+      "id": "auto-b7a829b477",
       "category": "Gesellschaft",
-      "title": "AfD-Antrag abgelehnt: Brandenburg gegen Medienstaatsvertrag-Kündigung",
+      "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
       "symbol": "◎",
       "relevance": 83,
-      "date": "18.12.2026",
-      "description": "Auch in Brandenburg haben AfD und BSW gemeinsam versucht, eine Kündigung der Medienstaatsverträge in die Wege zu leiten.",
+      "date": "20.12.2026",
+      "description": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/inland/regional/brandenburg/rbb-afd-antrag-brandenburg-stimmt-gegen-kuendigung-rundfunkstaatsvertrags-100.html"
+      "sourceUrl": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
     },
     {
       "id": "auto-3b4cec2ba8",
@@ -129,32 +129,18 @@
       "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_448_61311.html"
     },
     {
-      "id": "auto-77eb2b91a5",
+      "id": "auto-99b54e0814",
       "category": "Nachhaltigkeit",
-      "title": "Superkondensatoren speichern mehr Energie mithilfe von Babassu-Nussschalen",
+      "title": "Top 10: Die beste Dockingstation im Test – Strom, Bild & Daten über ein Kabel",
       "symbol": "↻",
       "relevance": 84,
-      "date": "18.12.2026",
-      "description": "Die Steigerung der Energiedichte von Superkondensatoren ist eine Herausforderung.",
+      "date": "19.12.2026",
+      "description": "Egal, ob Macbook oder Windows-Laptop: Anschlüsse für LAN, USB-A oder HDMI sind Mangelware.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Superkondensatoren-speichern-mehr-Energie-mithilfe-von-Babassu-Nussschalen-11565732.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-      "id": "auto-eab35362cc",
-      "category": "Business",
-      "title": "Besuche von Orchesterkonzerten, Theatern und Museen erneut gestiegen",
-      "symbol": "↗",
-      "relevance": 85,
-      "date": "17.12.2026",
-      "description": "Orchester, Theater und Museen in Deutschland haben in der Spielzeit 2023/2024 beziehungsweise im Jahr 2024 erneut einen Besucheranstieg verzeichnet.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von Statistisches Bundesamt abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "Jetzt",
-      "source": "Statistisches Bundesamt",
-      "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_445_216.html"
+      "sourceUrl": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-dockingstation-im-test-strom-bild-und-daten-per-usb-c/nvxfwxg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
       "id": "auto-e38adfb788",
@@ -171,46 +157,60 @@
       "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_441_421.html"
     },
     {
-      "id": "auto-5b0a00ed08",
+      "id": "auto-2d1ab6641e",
       "category": "KI",
-      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
+      "title": "heise-Angebot: iX-Workshop: Make.com und n8n – Geschäftsprozesse mit KI-Agenten automatisi",
       "symbol": "✦",
       "relevance": 84,
-      "date": "19.12.2026",
-      "description": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
+      "date": "20.12.2026",
+      "description": "Lernen Sie, wie Sie mit Make.com und n8n intelligente KI-Agenten für die Automatisierung Ihrer Geschäftsprozesse einsetzen, ohne selbst zu programmieren.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/iX-Workshop-Make-com-und-n8n-Geschaeftsprozesse-mit-KI-Agenten-automatisieren-11550265.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-f8a691f0ff",
-      "category": "KI",
-      "title": "Kommentar: Wer programmiert hier wen arbeitslos?",
-      "symbol": "✦",
+      "id": "auto-4bd8b2e164",
+      "category": "Nachhaltigkeit",
+      "title": "Baugenehmigung für Gigawatt-Batteriespeicher in Baden-Württemberg erteilt",
+      "symbol": "↻",
       "relevance": 84,
       "date": "19.12.2026",
-      "description": "Ein Informatikstudium galt lange als Jobgarantie.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "Jetzt",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-      "id": "auto-aeb3cfbb3a",
-      "category": "Technologie",
-      "title": "Südkorea will Strafmaß für Cyberattacken verdoppeln",
-      "symbol": "◇",
-      "relevance": 84,
-      "date": "18.12.2026",
-      "description": "Nach einer Welle von Cyberattacken will Südkorea diese künftig härter bestrafen.",
+      "description": "Ein gigantischer Batteriespeicher bei Pulverdingen soll eine Strommenge vorhalten, die dem Tagesstromverbrauch hunderttausender Einfamilienhäuser entspricht.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Suedkorea-will-Strafmass-fuer-Cyberattacken-verdoppeln-11566412.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+      "id": "auto-4f88cac298",
+      "category": "Business",
+      "title": "heise-Angebot: iX-Workshop: BCM – Notfallplanung und Notfallübungen",
+      "symbol": "↗",
+      "relevance": 84,
+      "date": "19.12.2026",
+      "description": "Erstellen Sie für Ihr Unternehmen einen Leitfaden zur professionellen IT-Notfallplanung im interaktiven Workshop.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "Jetzt",
+      "source": "heise online",
+      "sourceUrl": "https://www.heise.de/news/iX-Workshop-BCM-Notfallplanung-und-Notfalluebungen-11548690.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+      "id": "auto-87990ec7c5",
+      "category": "KI",
+      "title": "Gemini Helium: Google präsentiert die nächste KI",
+      "symbol": "✦",
+      "relevance": 84,
+      "date": "19.12.2026",
+      "description": "Googles neues KI-Modell Gemini Helium soll seinen Vorgänger Hydrogen in bestimmten Punkten deutlich toppen.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "Jetzt",
+      "source": "heise online",
+      "sourceUrl": "https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
   ]
 }
