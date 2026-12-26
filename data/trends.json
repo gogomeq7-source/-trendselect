@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:25:31+00:00",
+  "updatedAt": "2026-12-26T11:48:12+00:00",
   "generator": "TrendSelect RSS Radar 1.0",
   "trends": [
     {
@@ -17,18 +17,32 @@
       "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_453_32421.html"
     },
     {
-      "id": "auto-d2b1b5f2c0",
+      "id": "auto-af966ad666",
       "category": "KI",
-      "title": "OpenAI-Chef will US-Behörde zur KI-Regulierung",
+      "title": "heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrie",
       "symbol": "✦",
       "relevance": 84,
-      "date": "24.12.2026",
-      "description": "Warnungen vor unkontrollierbarer KI häufen sich.",
+      "date": "26.12.2026",
+      "description": "Üben Sie direkt am Code, wie Sie aus spezialisierten KI-Agenten ein eigenes Multiagentensystem aufbauen, das komplexe Aufgaben automatisiert erledigen kann.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11544060.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+      "id": "auto-fb2657f352",
+      "category": "Technologie",
+      "title": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
+      "symbol": "◇",
+      "relevance": 84,
+      "date": "25.12.2026",
+      "description": "Trump will trotz wirtschaftlicher Bedenken schärfere Exportkontrollen unterzeichnen.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "1–3 Jahre",
+      "source": "heise online",
+      "sourceUrl": "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
       "id": "auto-b50397c837",
@@ -43,20 +57,6 @@
       "horizon": "1–3 Jahre",
       "source": "heise online",
       "sourceUrl": "https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-      "id": "auto-a0fcb24728",
-      "category": "Technologie",
-      "title": "WhatsApp: Private Chats werden postquantensicher",
-      "symbol": "◇",
-      "relevance": 84,
-      "date": "24.12.2026",
-      "description": "Meta will die Umstellung seiner Dienste auf postquantensichere Verschlüsselung bis Ende 2027 vollzogen haben.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "1–3 Jahre",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/WhatsApp-Private-Chats-werden-postquantensicher-11571579.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
       "id": "auto-ae3d54ee5c",
@@ -101,46 +101,88 @@
       "sourceUrl": "https://www.heise.de/bestenlisten/testbericht/withings-u-scan-im-test-smarte-urinanalyse-fuer-zu-hause/rg21l0m?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-cff14bdcf3",
+      "id": "auto-ae7e6a9dbe",
       "category": "Gesellschaft",
-      "title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
+      "title": "Kirchen rufen zu mehr Mitgefühl auf",
       "symbol": "◎",
       "relevance": 83,
       "date": "25.12.2026",
-      "description": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht.",
+      "description": "Mehr Zusammenhalt, weniger Ausgrenzung - dazu haben die Kirchen zu Weihnachten aufgerufen.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html"
+      "sourceUrl": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html"
     },
     {
-      "id": "auto-8432be31e0",
+      "id": "auto-390f34a080",
       "category": "Nachhaltigkeit",
-      "title": "Kühlkreislauf an ISS fällt aus: Reparatur über Weihnachten nötig",
+      "title": "Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink",
       "symbol": "↻",
       "relevance": 84,
-      "date": "23.12.2026",
-      "description": "So wirklich gemütlich ist Weihnachten an Bord der Internationalen Raumstation ohnehin schon nicht.",
+      "date": "26.12.2026",
+      "description": "Knackig kalte Winter, knackig hohe Gaspreise: Wir diskutieren überholte Vorbehalte gegen Wärmepumpen und den Nutzen von smarten Heizungsthermostaten.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/ISS-Astronauten-sollen-an-Weihnachten-Kuehlsystem-reparieren-11570177.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-1c9b5e1d98",
+      "id": "auto-e34ec9d7a8",
       "category": "Nachhaltigkeit",
-      "title": "Klimaresistenter Hopfen - schmeckt das Bier bald anders?",
+      "title": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
       "symbol": "↻",
       "relevance": 83,
-      "date": "24.12.2026",
-      "description": "Hopfen reagiert empfindlich auf die Erderwärmung.",
+      "date": "26.12.2026",
+      "description": "Argentinien setzt zunehmend auf den Export von Flüssiggas, gewonnen durch Fracking.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html"
+      "sourceUrl": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html"
+    },
+    {
+      "id": "auto-5c506345ef",
+      "category": "KI",
+      "title": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
+      "symbol": "✦",
+      "relevance": 84,
+      "date": "26.12.2026",
+      "description": "Das Fotojahr passte nicht unter einen Weihnachtsbaum: Neue APS-C-Kameras, KI-Werkzeuge und Streit um Trainingsdaten und Bildechtheit prägten 2026.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "Jetzt",
+      "source": "heise online",
+      "sourceUrl": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+      "id": "auto-48a6a67bfd",
+      "category": "Business",
+      "title": "Pseudozufallszahlen statt Messwerte: Hunderte Forschungsarbeiten unter Verdacht",
+      "symbol": "↗",
+      "relevance": 84,
+      "date": "25.12.2026",
+      "description": "Zwei Projekte finden in Hunderten Studien Daten, die sich mit Zufallszahlengeneratoren reproduzieren lassen.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "Jetzt",
+      "source": "heise online",
+      "sourceUrl": "https://www.heise.de/news/Pseudozufallszahlen-statt-Messwerte-Hunderte-Forschungsarbeiten-unter-Verdacht-11571743.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+      "id": "auto-a0fcb24728",
+      "category": "Technologie",
+      "title": "WhatsApp: Private Chats werden postquantensicher",
+      "symbol": "◇",
+      "relevance": 84,
+      "date": "24.12.2026",
+      "description": "Meta will die Umstellung seiner Dienste auf postquantensichere Verschlüsselung bis Ende 2027 vollzogen haben.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "1–3 Jahre",
+      "source": "heise online",
+      "sourceUrl": "https://www.heise.de/news/WhatsApp-Private-Chats-werden-postquantensicher-11571579.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
       "id": "auto-ff23e8dbc1",
@@ -157,60 +199,18 @@
       "sourceUrl": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-0a1f693379",
-      "category": "Technologie",
-      "title": "Jetzt handeln! Angriffe auf Starface-Telefonanlagen",
-      "symbol": "◇",
-      "relevance": 84,
-      "date": "24.12.2026",
-      "description": "Admins mit Starface-Telefonanlagen müssen zügig aktiv werden und ihre Instanzen absichern.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "1–3 Jahre",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-      "id": "auto-fc6fbf61b8",
-      "category": "Technologie",
-      "title": "heise-Angebot: iX-Workshop: Sichere Softwareentwicklung – Schwachstellen erkennen und verm",
-      "symbol": "◇",
-      "relevance": 84,
-      "date": "24.12.2026",
-      "description": "Lernen Sie praxisnah, wie Sie Schwachstellen in Anwendungen gezielt vorbeugen und einen sicheren Entwicklungsprozess in Ihrem Unternehmen verankern.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "1–3 Jahre",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/iX-Workshop-Sichere-Softwareentwicklung-Schwachstellen-erkennen-und-vermeiden-11550335.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-      "id": "auto-c952b67478",
+      "id": "auto-d2b1b5f2c0",
       "category": "KI",
-      "title": "Klage gescheitert: KI-Assistenten dürfen keine Behördenanträge stellen",
+      "title": "OpenAI-Chef will US-Behörde zur KI-Regulierung",
       "symbol": "✦",
       "relevance": 84,
-      "date": "23.12.2026",
-      "description": "Das Verwaltungsgericht Düsseldorf weist eine Datenschutzklage ab, da ein KI-Agent die Beschwerde selbst führte.",
+      "date": "24.12.2026",
+      "description": "Warnungen vor unkontrollierbarer KI häufen sich.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-      "id": "auto-b1606e965f",
-      "category": "Business",
-      "title": "DSA-Datenbank: Marktplätze verschleiern illegale Ware mit AGB-Labels",
-      "symbol": "↗",
-      "relevance": 84,
-      "date": "23.12.2026",
-      "description": "Eine Auswertung von Verbraucherschützern nach dem DSA offenbart kaputte Zeitstempel bei Amazon, lange Laufzeiten bei Temu und kaum Treffer auf illegale Inhalte.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "Jetzt",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/DSA-Datenbank-Marktplaetze-verschleiern-illegale-Ware-mit-AGB-Labels-11570959.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
   ]
 }
