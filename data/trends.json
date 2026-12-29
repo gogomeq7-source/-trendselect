@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-28T14:38:42+00:00",
+  "updatedAt": "2026-12-29T13:46:08+00:00",
   "generator": "TrendSelect RSS Radar 1.0",
   "trends": [
     {
-      "id": "auto-50ad4c1afb",
+      "id": "auto-8ed5621531",
       "category": "KI",
-      "title": "Potenzieller Treibhauseffekt verwendeter fluorierter Treibhausgase sinkt 2025 um 8,4 %",
-      "symbol": "✦",
-      "relevance": 85,
-      "date": "22.12.2026",
-      "description": "Die von der deutschen Wirtschaft im Jahr 2025 eingesetzte Menge an fluorierten Treibhausgasen entsprach 5,7 Millionen Tonnen CO2-Äquivalenten.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von Statistisches Bundesamt abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "Jetzt",
-      "source": "Statistisches Bundesamt",
-      "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_453_32421.html"
-    },
-    {
-      "id": "auto-98f05ae434",
-      "category": "KI",
-      "title": "macOS: ChatGPT-App verliert Intel-Unterstützung",
+      "title": "Eigenleben von KI-Agenten: OpenAI gab offenbar massive Nachhilfe",
       "symbol": "✦",
       "relevance": 84,
-      "date": "28.12.2026",
-      "description": "Künftig können Besitzer von x86-Apple-Rechnern die Desktop-App von OpenAI nicht mehr nutzen.",
+      "date": "29.12.2026",
+      "description": "Die Geschichte autonomer OpenAI-Agenten, die heirateten, entpuppt sich als PR-Story: Ein Mitarbeiter steuerte das Verhalten mit.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/macOS-ChatGPT-App-verliert-Intel-Unterstuetzung-11572275.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+      "id": "auto-61fb98dffd",
+      "category": "KI",
+      "title": "heise-Angebot: iX-Workshop: Effizienter programmieren mit Claude Code",
+      "symbol": "✦",
+      "relevance": 84,
+      "date": "29.12.2026",
+      "description": "Erfahren Sie, wie Sie Ihre Entwicklungsaufgaben mit Claude Code autonom bearbeiten lassen und Ihre Workflows mit KI-Agenten spürbar beschleunigen können.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "Jetzt",
+      "source": "heise online",
+      "sourceUrl": "https://www.heise.de/news/iX-Workshop-Effizienter-programmieren-mit-Claude-Code-11550483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
       "id": "auto-c4199be974",
@@ -87,18 +87,18 @@
       "sourceUrl": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html"
     },
     {
-      "id": "auto-8a8043deb3",
+      "id": "auto-98730c0796",
       "category": "Gesellschaft",
-      "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
+      "title": "Liveblog zu US-Angriff: ++ Díaz-Canel schwört Bevölkerung auf Widerstand ein ++",
       "symbol": "◎",
       "relevance": 83,
-      "date": "27.12.2026",
-      "description": "Gesundheitsminister Linnemann will, dass Kassenpatienten schneller an Facharzttermine kommen - in dringenden Fällen innerhalb von sieben Werktagen.",
+      "date": "28.12.2026",
+      "description": "Bei einer Demonstration in Havanna hat Kubas Präsident Díaz-Canel seine Landsleute auf Widerstand gegen die USA eingeschworen.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html"
+      "sourceUrl": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html"
     },
     {
       "id": "auto-83ab90ad2d",
@@ -115,34 +115,6 @@
       "sourceUrl": "https://www.heise.de/hintergrund/Missing-Link-Smart-Meter-eingebaut-Daten-gesperrt-Transparenz-Fehlanzeige-11571583.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-390f34a080",
-      "category": "Nachhaltigkeit",
-      "title": "Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink",
-      "symbol": "↻",
-      "relevance": 84,
-      "date": "26.12.2026",
-      "description": "Knackig kalte Winter, knackig hohe Gaspreise: Wir diskutieren überholte Vorbehalte gegen Wärmepumpen und den Nutzen von smarten Heizungsthermostaten.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "1–3 Jahre",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-      "id": "auto-58d0a7a04b",
-      "category": "Business",
-      "title": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
-      "symbol": "↗",
-      "relevance": 89,
-      "date": "27.12.2026",
-      "description": "Deutschlands Industrie droht weiterhin Stellenabbau: Hohe Energiekosten und Bürokratie belasten sie.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "Jetzt",
-      "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
-    },
-    {
       "id": "auto-5f2eddc3d4",
       "category": "Business",
       "title": "Industrie: Lage spitzt sich zu, KI ist eine Chance",
@@ -157,60 +129,74 @@
       "sourceUrl": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-f250c4108b",
+      "id": "auto-a74eb24d39",
       "category": "Technologie",
-      "title": "40C3: Ernüchternde Bestandsaufnahme zu humanoiden Robotern",
+      "title": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
+      "symbol": "◇",
+      "relevance": 86,
+      "date": "29.12.2026",
+      "description": "Singapur hat als erstes Land weltweit Anklage gegen Megaspeed erhoben.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "1–3 Jahre",
+      "source": "tagesschau.de",
+      "sourceUrl": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html"
+    },
+    {
+      "id": "auto-9490cbff6d",
+      "category": "Technologie",
+      "title": "Zahlen, bitte! Motorola 68000: 16/32-Bit-Herz von Amiga, Atari, Macintosh",
       "symbol": "◇",
       "relevance": 84,
-      "date": "28.12.2026",
-      "description": "Hamburger Forscher dämpfen Erwartungen an zweibeinige Roboter: Zwischen Fußballplatz, Haushalt und Fabrikhalle fehlen noch Daten, Safety und offene Hardware.",
+      "date": "29.12.2026",
+      "description": "Motorolas MC68000-Prozessor war der Grundstein für die 16/32-Bit-Generation der Homecomputer und wäre fast das Herz des IBM-PCs geworden.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/40C3-Humanoide-Roboter-viel-Hype-geringe-Alltagstauglichkeit-11572445.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/hintergrund/Zahlen-bitte-Motorola-68000-16-32-Bit-Herz-von-Amiga-Atari-Macintosh-11572913.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-3d3806fc43",
-      "category": "Technologie",
-      "title": "Singapur klagt früheren Nvidia-Kunden Megaspeed an",
-      "symbol": "◇",
+      "id": "auto-297638cbeb",
+      "category": "Business",
+      "title": "Ölkrise, E-Auto-Boom und die eindrücklichsten Tests: Ein Rückblick auf 2026",
+      "symbol": "↗",
+      "relevance": 84,
+      "date": "29.12.2026",
+      "description": "Unser Jahresrückblick auf die E-Mobilität 2026 zwischen Weltpolitik, Spritpreisen und der Krise der Autoindustrie – und Testwagen, die sich eingeprägt haben.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "Jetzt",
+      "source": "heise online",
+      "sourceUrl": "https://www.heise.de/meinung/Oelkrise-E-Auto-Boom-und-die-eindruecklichsten-Tests-Ein-Rueckblick-auf-2026-11570292.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+      "id": "auto-52bc1f83b6",
+      "category": "KI",
+      "title": "Suchen ohne KI-Texte: So einfach können Google und Bing sein",
+      "symbol": "✦",
       "relevance": 84,
       "date": "28.12.2026",
-      "description": "Sind trotz US-Exportkontrollen leistungsstarke KI-Chips nach China gelangt? Eine Schlüsselfirma der Affäre muss sich nun in Singapur vor Gericht verantworten.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "1–3 Jahre",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Singapur-klagt-frueheren-Nvidia-Kunden-Megaspeed-an-11572437.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-      "id": "auto-45307eda1a",
-      "category": "KI",
-      "title": "KI schickt immer mehr Menschen zum Giftnotruf",
-      "symbol": "✦",
-      "relevance": 84,
-      "date": "27.12.2026",
-      "description": "Bei Fragen zu Pflanzen, Nahrung oder Chemikalien wird oft KI befragt.",
+      "description": "Die großen Suchmaschinen stellen Suchergebnisse inzwischen hinten an, Ausgaben großer Sprachmodelle kommen zuerst.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/Suchen-ohne-KI-Texte-So-einfach-koennen-Google-und-Bing-sein-11562277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-be9a1b1d05",
+      "id": "auto-c5260f783e",
       "category": "KI",
-      "title": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen",
+      "title": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse und fehlendem Impressum ab",
       "symbol": "✦",
       "relevance": 84,
-      "date": "27.12.2026",
-      "description": "Endpoint-Security-Spezialist Tanium nutzte seine Hauskonferenz, um Kurs in Richtung Agentic Defense zu setzen.",
+      "date": "28.12.2026",
+      "description": "Klauseln in den Nutzungsbedingungen von Metas KI-Agent Muse benachteiligen Anwender laut Verbraucherschützern unangemessen.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
   ]
 }
