@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:18:09+00:00",
+  "updatedAt": "2027-01-01T13:49:26+00:00",
   "generator": "TrendSelect RSS Radar 1.0",
   "trends": [
     {
@@ -73,32 +73,46 @@
       "sourceUrl": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html"
     },
     {
-      "id": "auto-46270a4768",
+      "id": "auto-a1098dd649",
       "category": "Business",
-      "title": "Marktbericht: DAX beendet Börsenjahr mit deutlichem Plus",
+      "title": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
       "symbol": "↗",
       "relevance": 86,
-      "date": "30.12.2026",
-      "description": "Ein Börsenjahr mit vielen Überraschungen geht zu Ende.",
+      "date": "01.01.2027",
+      "description": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
       "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html"
+      "sourceUrl": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html"
     },
     {
-      "id": "auto-7fb08763c2",
+      "id": "auto-93afb91947",
       "category": "Gesellschaft",
-      "title": "Kampf gegen riskantes Trinken: Was die Regierung ändern will",
+      "title": "US-Jugendschutz: Richter stellt sich gegen Tech-Konzerne",
+      "symbol": "◎",
+      "relevance": 84,
+      "date": "31.12.2026",
+      "description": "Ein US-Bundesrichter lehnte den Antrag von Meta, Google und TikTok auf eine einstweilige Verfügung ab, das kalifornische Gesetz für Soziale Medien zu stoppen.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "1–3 Jahre",
+      "source": "heise online",
+      "sourceUrl": "https://www.heise.de/news/Tech-Konzerne-scheitern-mit-Eilantrag-gegen-Jugendschutzgesetz-11574033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+      "id": "auto-ef454db22c",
+      "category": "Gesellschaft",
+      "title": "CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff",
       "symbol": "◎",
       "relevance": 83,
       "date": "31.12.2026",
-      "description": "Jeder dritte Erwachsene in Deutschland trinkt so viel Alkohol, dass er oder sie mit gesundheitlichen Folgen rechnen muss.",
+      "description": "Ein Bericht der CIA widerlegt offenbar die Argumentation von US-Präsident Trump für den Angriff auf Kuba.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html"
+      "sourceUrl": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html"
     },
     {
       "id": "auto-95950a5751",
@@ -129,20 +143,6 @@
       "sourceUrl": "https://www.tagesschau.de/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.html"
     },
     {
-      "id": "auto-a14cc0755f",
-      "category": "Technologie",
-      "title": "Website der französischen Nationalversammlung gekapert",
-      "symbol": "◇",
-      "relevance": 84,
-      "date": "30.12.2026",
-      "description": "In der Nacht auf Mittwoch erscheint auf der Webseite plötzlich die Botschaft eines Cyberkriminellen.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "1–3 Jahre",
-      "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
       "id": "auto-2259c39311",
       "category": "Technologie",
       "title": "BMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you",
@@ -155,6 +155,20 @@
       "horizon": "1–3 Jahre",
       "source": "heise online",
       "sourceUrl": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+      "id": "auto-447e606e12",
+      "category": "Technologie",
+      "title": "SpaceX bedroht mit Mond-Internet die ruhigste Funkzone des Sonnensystems",
+      "symbol": "◇",
+      "relevance": 84,
+      "date": "30.12.2026",
+      "description": "SpaceX möchte mit einem zweiten Satelliteninternet den Mond abdecken.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "1–3 Jahre",
+      "source": "heise online",
+      "sourceUrl": "https://www.heise.de/news/SpaceX-bedroht-mit-Mond-Internet-die-ruhigste-Funkzone-des-Sonnensystems-11573617.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
       "id": "auto-30304d7240",
@@ -197,20 +211,6 @@
       "horizon": "Jetzt",
       "source": "heise online",
       "sourceUrl": "https://www.heise.de/news/Brainstorming-beim-CCC-Wie-koennen-wir-die-KI-Zukunft-mitgestalten-11573377.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-      "id": "auto-ae3d54ee5c",
-      "category": "Business",
-      "title": "Herbstaussaat zur Ernte 2027: Anbau von Wintergetreide nahezu unverändert",
-      "symbol": "↗",
-      "relevance": 84,
-      "date": "22.12.2026",
-      "description": "Im Herbst 2026 haben die landwirtschaftlichen Betriebe in Deutschland auf 4,9 Millionen Hektar Ackerland Wintergetreide für die kommende Erntesaison 2027 ausgesät.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von Statistisches Bundesamt abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "Jetzt",
-      "source": "Statistisches Bundesamt",
-      "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_454_41241.html"
     }
   ]
 }
