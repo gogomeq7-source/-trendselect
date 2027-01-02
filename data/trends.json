@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:49:26+00:00",
+  "updatedAt": "2027-01-02T12:26:58+00:00",
   "generator": "TrendSelect RSS Radar 1.0",
   "trends": [
     {
@@ -45,32 +45,32 @@
       "sourceUrl": "https://www.heise.de/news/Bitcoin-Kurs-erholt-sich-Hoffnung-auf-Schutz-gegen-Quantencomputer-11574029.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-91e3d7718b",
+      "id": "auto-e3871e3eab",
       "category": "Technologie",
-      "title": "Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
+      "title": "Ein Jahr Digital Independence Day – live vom 40C3 | c’t uplink",
       "symbol": "◇",
-      "relevance": 84,
-      "date": "30.12.2026",
-      "description": "Agibot präsentiert Nora als seinen ersten „Hyper-Humanoid“.",
+      "relevance": 87,
+      "date": "02.01.2027",
+      "description": "Seit einem Jahr helfen Freiwillige beim Umstieg auf unabhängige Software und Dienste.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/Ein-Jahr-Digital-Independence-Day-live-vom-40C3-c-t-uplink-11574185.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-bb80ecd463",
+      "id": "auto-31b770a086",
       "category": "Business",
-      "title": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
+      "title": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern",
       "symbol": "↗",
       "relevance": 86,
-      "date": "31.12.2026",
-      "description": "Wie geht es weiter nach dem US-Angriff auf Kuba? Die wirtschaftliche Not im Land wächst, Reformen geraten ins Stocken.",
+      "date": "01.01.2027",
+      "description": "Kommende Woche trifft sich die CSU zu ihrer traditionellen Klausur - und da soll es auch um die Autoindustrie gehen.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "Jetzt",
       "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html"
+      "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html"
     },
     {
       "id": "auto-a1098dd649",
@@ -101,18 +101,32 @@
       "sourceUrl": "https://www.heise.de/news/Tech-Konzerne-scheitern-mit-Eilantrag-gegen-Jugendschutzgesetz-11574033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-ef454db22c",
+      "id": "auto-4bd05894d9",
       "category": "Gesellschaft",
-      "title": "CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff",
+      "title": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien",
       "symbol": "◎",
       "relevance": 83,
-      "date": "31.12.2026",
-      "description": "Ein Bericht der CIA widerlegt offenbar die Argumentation von US-Präsident Trump für den Angriff auf Kuba.",
+      "date": "01.01.2027",
+      "description": "In Großbritannien ist ein Gesetz in Kraft getreten, mit dem langfristig eine rauchfreie Gesellschaft geschaffen werden soll.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html"
+      "sourceUrl": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html"
+    },
+    {
+      "id": "auto-fa898e8506",
+      "category": "Nachhaltigkeit",
+      "title": "Das ändert sich 2027 in der Klimapolitik",
+      "symbol": "↻",
+      "relevance": 86,
+      "date": "02.01.2027",
+      "description": "Nach langem Streit hat die Bundesregierung wichtige Entscheidungen für 2027 getroffen: Die Stromsteuer soll sinken, Solaranlagen werden doch weiter gefördert.",
+      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
+      "stage": "Wachstum",
+      "horizon": "1–3 Jahre",
+      "source": "tagesschau.de",
+      "sourceUrl": "https://www.tagesschau.de/inland/innenpolitik/klimapolitik-ausblick-2027-100.html"
     },
     {
       "id": "auto-95950a5751",
@@ -129,46 +143,32 @@
       "sourceUrl": "https://www.heise.de/news/Nach-drei-Ausseneinsaetzen-Kuehlkreislauf-der-ISS-wieder-repariert-11573409.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-0937e78274",
-      "category": "Nachhaltigkeit",
-      "title": "Schwer statt spritzig: Wie der Klimawandel den Sekt gefährdet",
-      "symbol": "↻",
-      "relevance": 83,
-      "date": "31.12.2026",
-      "description": "Heiße Sommer werden zum Problem für Sektproduzenten.",
-      "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von tagesschau.de abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
-      "stage": "Wachstum",
-      "horizon": "1–3 Jahre",
-      "source": "tagesschau.de",
-      "sourceUrl": "https://www.tagesschau.de/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.html"
-    },
-    {
-      "id": "auto-2259c39311",
+      "id": "auto-ea72651601",
       "category": "Technologie",
-      "title": "BMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you",
+      "title": "Mutmaßlicher Cyberangriff: Landtage in Deutschland betroffen",
       "symbol": "◇",
-      "relevance": 84,
-      "date": "30.12.2026",
-      "description": "Nach den 40C3-Vorträgen bestätigen Antworten vom Digitalministerium und Sprind zentrale Befunde von Sicherheitsforschern.",
+      "relevance": 87,
+      "date": "01.01.2027",
+      "description": "Mehrere Landtage sind möglicherweise indirekt von einem Hackerangriff betroffen.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/Mutmasslicher-Cyberangriff-Landtage-in-Deutschland-betroffen-11574201.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
-      "id": "auto-447e606e12",
+      "id": "auto-91e3d7718b",
       "category": "Technologie",
-      "title": "SpaceX bedroht mit Mond-Internet die ruhigste Funkzone des Sonnensystems",
+      "title": "Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
       "symbol": "◇",
       "relevance": 84,
       "date": "30.12.2026",
-      "description": "SpaceX möchte mit einem zweiten Satelliteninternet den Mond abdecken.",
+      "description": "Agibot präsentiert Nora als seinen ersten „Hyper-Humanoid“.",
       "insight": "Dieses Signal wird automatisch aus einer aktuellen Veröffentlichung von heise online abgeleitet. Der Relevanzwert berücksichtigt Aktualität, Quellengewicht und thematische Signalstärke.",
       "stage": "Wachstum",
       "horizon": "1–3 Jahre",
       "source": "heise online",
-      "sourceUrl": "https://www.heise.de/news/SpaceX-bedroht-mit-Mond-Internet-die-ruhigste-Funkzone-des-Sonnensystems-11573617.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      "sourceUrl": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     },
     {
       "id": "auto-30304d7240",
